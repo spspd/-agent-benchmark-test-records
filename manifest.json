@@ -1,0 +1,17 @@
+{
+  "created": "2026-05-11",
+  "tasks": 12,
+  "assets": [
+    "buggy_sales_analysis.py",
+    "building_map.png",
+    "meeting_notes.md",
+    "menu_board.jpg",
+    "mock_conference_form.html",
+    "park_bench.jpg",
+    "parking_fee_sign.png",
+    "parking_lot.jpg",
+    "sales_data.csv",
+    "sample_deck_template.pptx",
+    "sample_report.pdf"
+  ]
+}
